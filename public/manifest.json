@@ -1,0 +1,15 @@
+{
+  "name": "Flo",
+  "short_name": "Flo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A6B45",
+  "theme_color": "#1A6B45",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
